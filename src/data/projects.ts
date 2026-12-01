@@ -17,7 +17,7 @@ export const projects: Project[] = [
   {
     title: "Wibusoft",
     description:
-      "Platform bot WhatsApp tanpa coding dengan 400 fitur siap pakai, dari AI, game, sampai tools grup. Melayani 130K+ klien. Saya membangun dan merawatnya sebagai full stack developer sejak 2021.",
+      "Platform bot WhatsApp tanpa coding dengan 400 fitur siap pakai, dari AI, game, sampai tools grup. Dipakai 130K+ pengguna. Saya mendirikannya bersama seorang rekan pada 2021 dan mengembangkannya sebagai full stack developer.",
     tags: ["Full Stack", "WhatsApp", "Chatbot"],
     link: { label: "Kunjungi", href: "https://wibusoft.com" },
     image: "/projects/wibusoft.png",
@@ -42,6 +42,34 @@ export const projects: Project[] = [
     link: { label: "npm", href: "https://www.npmjs.com/package/@aqul/akinator-api" },
     image: "/projects/akinator-api.png",
     featured: true,
+  },
+  {
+    title: "Sistem CBT Pekan Raya Fisika",
+    description:
+      "Sistem ujian daring untuk olimpiade fisika HIMAFI FMIPA Universitas Riau, saya tulis ulang dari PHP native ke Bun dan Elysia. Lolos uji beban 1.000 peserta serentak tanpa kegagalan, dengan login p95 turun dari 11,2 detik ke 1,01 detik.",
+    tags: ["Bun", "Elysia", "PostgreSQL", "Redis"],
+    link: { label: "Kunjungi", href: "https://pekanrayafisikaxi.com/" },
+  },
+  {
+    title: "Emora UPA BK",
+    description:
+      "Layanan konseling digital UPA BK Universitas Riau: chatbot dengan pemeriksaan keselamatan dua lapis, skrining PHQ-9 dan GAD-7, serta dashboard konselor real-time.",
+    tags: ["Next.js", "FastAPI", "Python", "Docker"],
+    link: { label: "Kunjungi", href: "https://emoraupabk.unri.ac.id/" },
+  },
+  {
+    title: "Finoch",
+    description:
+      "Aplikasi pengelolaan keuangan mahasiswa yang bisa mencatat transaksi lewat suara, memindai struk, dan tetap berjalan tanpa internet. Dibangun bertiga; saya merancang ulang antarmuka, aksesibilitas, pengenal bahasa percakapan, dan sinkronisasi data offline.",
+    tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
+    repo: "https://github.com/Sohibbal/finoch",
+  },
+  {
+    title: "Undangan Pernikahan Digital",
+    description:
+      "Aplikasi undangan pernikahan dengan RSVP, galeri foto, dan buku tamu, dibangun bersama tim. Saya mengerjakan autentikasi, halaman login, data tamu, dan tampilan responsif.",
+    tags: ["Laravel", "PHP", "Tailwind CSS"],
+    repo: "https://github.com/zennn08/Undangan-Pernikahan",
   },
   {
     title: "BaseSelfBot",

@@ -22,15 +22,16 @@ export const profile: Profile = {
   name: "Akhlaqul Muhammad Fadwa",
   highlight: "Fadwa",
   tagline: "// HALO, SAYA",
-  bio: "Mahasiswa Teknik Informatika Universitas Riau dan Full Stack Developer di Wibusoft. Fokus di backend, sekarang lagi serius mendalami Go.",
+  bio: "Mahasiswa Teknik Informatika Universitas Riau dan Co-Founder Wibusoft. Berpengalaman mengembangkan REST API dan aplikasi web dengan TypeScript, PHP, Laravel, dan Next.js.",
   photo: "/profile-img.jpg",
   github: "https://github.com/zennn08",
+  email: "am.fadwa15@gmail.com",
   socials: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/akhlaqul-muhammad-fadwa/" },
     { label: "Instagram", href: "https://instagram.com/a_muhammad_f15" },
   ],
   stats: [
-    { value: "130K+", label: "klien Wibusoft" },
+    { value: "130K+", label: "pengguna Wibusoft" },
     { value: "110K+", label: "unduhan npm" },
   ],
 };

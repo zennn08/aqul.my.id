@@ -14,19 +14,18 @@ export type School = {
 
 export const work: Role[] = [
   {
-    role: "Full Stack Developer",
+    role: "Co-Founder & Full Stack Developer",
     org: "Wibusoft",
     period: "Agu 2021 - Sekarang",
     points: [
-      "Membangun dan merawat seluruh sistem chatbot WhatsApp, dari antarmuka sampai logika backend, untuk 130K+ klien.",
-      "Mengelola deployment ke server produksi dan pemeliharaan rutin agar layanan tetap online untuk pengguna harian.",
-      "Merancang dan mengoptimasi skema database untuk data pengguna dan log pesan bervolume tinggi.",
+      "Membangun dari awal layanan bot WhatsApp yang kini dipakai 130K+ pengguna terdaftar, didirikan dan dikelola bersama seorang rekan.",
+      "Menangani deployment, pemeliharaan server, dan skema database PostgreSQL untuk log pesan bervolume tinggi.",
     ],
   },
   {
     role: "Asisten Lab Kecerdasan Buatan",
     org: "Universitas Riau",
-    period: "Agu 2026 - Sekarang",
+    period: "Jul 2026 - Nov 2026",
     points: [
       "Membimbing sesi praktikum Kecerdasan Buatan dan membantu mahasiswa mengimplementasikan konsep AI ke dalam kode.",
       "Menilai tugas praktikum dan memberi umpan balik.",
@@ -43,11 +42,12 @@ export const work: Role[] = [
     ],
   },
   {
-    role: "Magang",
+    role: "Magang Web Developer",
     org: "LPPM Universitas Riau",
     period: "Nov 2025 - Jan 2026",
     points: [
-      "Mengoptimasi aplikasi web internal dengan merapikan query database dan menyelesaikan masalah N+1.",
+      "Mengoptimasi aplikasi web internal dengan merapikan query database dan menyelesaikan masalah N+1, sehingga respons endpoint turun dari 50 detik menjadi di bawah 1 detik.",
+      "Membangun pipeline CD dengan GitLab CI untuk deploy otomatis ke server produksi.",
       "Membangun crawler API SINTA untuk mengotomatisasi pengumpulan data riset.",
     ],
   },
@@ -66,7 +66,7 @@ export const organizations: Role[] = [
   {
     role: "Wakil Ketua",
     org: "Engineering Robotic Club",
-    period: "Des 2025 - Sekarang",
+    period: "Des 2025 - Jun 2026",
     points: [
       "Mengoordinasi kegiatan harian dan alur kerja antardivisi.",
       "Mengawasi persiapan teknis lomba robotik.",
@@ -86,7 +86,7 @@ export const organizations: Role[] = [
 export const education: School[] = [
   {
     school: "Universitas Riau",
-    detail: "S1 Teknik Informatika",
+    detail: "S1 Teknik Informatika · IPK 3,78",
     period: "2023 - Sekarang",
   },
   {
